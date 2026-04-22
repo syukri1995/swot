@@ -1,0 +1,23 @@
+Institution Name:  
+Universiti Teknologi MARA (UiTM)
+
+Domain to Add:  
+isiswa.uitm.edu.my
+
+Official Website:  
+https://uitm.edu.my
+
+Evidence of IT‑related Courses:  
+UiTM offers multiple IT‑related programs such as Computer Science, Software Engineering, and Enterprise Programming.
+Example course page: https://ufuture.uitm.edu.my (ufuture.uitm.edu.my in Bing)
+
+Eligibility Confirmation:
+
+UiTM is a physical institution with student attendance across Malaysia.
+
+Offers IT‑related courses lasting more than one year.
+
+Students and staff actively use the uitm.edu.my domain for email communication.
+
+Request:  
+Please add uitm.edu.my to the JetBrains/swot repository so that UiTM students and faculty can access JetBrains educational licenses.
